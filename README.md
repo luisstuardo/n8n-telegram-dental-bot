@@ -184,9 +184,9 @@ Eres **[NOMBRE]**, la asistente virtual de recepción de la **[CLÍNICA]**.
 
 ---
 
-## Screenshot
+## Captura del workflow
 
-> Haz una captura de pantalla del workflow en n8n y añádela como `docs/workflow.png`
+![Telegram Dental Bot](docs/workflow.png)
 
 ---
 
